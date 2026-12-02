@@ -65,7 +65,7 @@ gemini mcp add --transport http docudetect https://docudetect.com/mcp
 Then `/mcp auth docudetect` in a session. Or in `~/.gemini/settings.json`:
 
 ```json
-{ "mcpServers": { "docudetect": { "httpUrl": "https://docudetect.com/mcp" } } }
+{ "mcpServers": { "docudetect": { "type": "http", "url": "https://docudetect.com/mcp" } } }
 ```
 
 ## Cursor (desktop)
