@@ -1,6 +1,6 @@
 {
   "name": "docudetect",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Prepare, send and track PDFs for signature in your DocuDetect account. Connects the DocuDetect MCP server (OAuth sign-in) and adds the docudetect-documents skill. It never signs or deletes.",
   "mcpServers": {
     "docudetect": { "type": "http", "url": "https://docudetect.com/mcp" }
